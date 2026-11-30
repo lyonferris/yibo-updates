@@ -1,7 +1,7 @@
 {
-  "version": "3.0.31",
-  "url": "https://cdn.jsdelivr.net/gh/lyonferris/yibo-updates@main/dist-3.0.31.zip",
-  "checksum": "f015d2a53645db28ef88c88c4a4fa3e997088efe3267944f20ac044f42671fb6",
-  "publishedAt": "2026-11-30T04:11:40.235Z",
-  "signature": "S+Vxi4035BDcWR3K3BU51WBzWmI7d/5IiWv3roV5TNTjP199jmlzvjU/PlXDvmZHrzTOTLptF3m+UnTpkg5MdQ=="
+  "version": "3.0.32",
+  "url": "https://cdn.jsdelivr.net/gh/lyonferris/yibo-updates@main/dist-3.0.32.zip",
+  "checksum": "a973cf8533d06c6239096a267ea08813fbcb845b2a376239f10d76ea190de3ce",
+  "publishedAt": "2026-11-30T04:40:02.000Z",
+  "signature": "uhGv3imIvAY1O4N0sH4GLpXAE3UcsPntx7H42ad3GuN+AbBC/Ob2IW1xmi3bsDZwd4nUPoBcU2BWh+UbAx3bMA=="
 }
